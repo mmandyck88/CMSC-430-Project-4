@@ -63,9 +63,3 @@ Semantic Error, When Types Mismatch
 Lexical Errors 0
 Syntax Errors 0
 Semantic Errors 7
-You are to submit two files.
-1. The first is a .zip file that contains all the source code for the project. The .zip file should contain the flex input file, which should be a .l file, the bison file, which should be a .y file, all .cc and .h files and a makefile that builds the project.
-2. The second is a Word document (PDF or RTF is also acceptable) that contains the documentation for the project, which should include the following:
-a. A discussion of how you approached the project
-b. A test plan that includes test cases that you have created indicating what aspects of the program each one is testing and a screen shot of your compiler run on that test case
-c. A discussion of lessons learned from the project and any improvements that could be made
